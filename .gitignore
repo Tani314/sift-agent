@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Generated data and run artifacts (reproducible from seeds)
+data/generated/
+runs/
+
+# Personal notes
+INTERVIEW_NOTES.md
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
